@@ -10,21 +10,21 @@ This Financial Dashboard contain the Main KPIs like Total Income **₹ 469.5K**,
 
 ## Table of Content
 
-[Project Overview](#-project-overview)
-[Dashboard Features](#-dashboard-features)
-[Dashboard Page](#-dashboard-page)
-[Key Performance Indicators (KPIs)](#-key-performance-indicators-kpis)
-[Visualization Used](#-visualizations-used)
-[Insights & Findings](#-insights--findings)
-[Data Preparations](#-data-preparation)
-[DAX Measures](#-dax-measures)
-[How to Use the Dashboard](#-how-to-use-the-dashboard)
-[Dataset Information](#️-dataset-information)
-[Project Structure](#️-project-structure)
-[Future Enhancement](#-future-enhancements)
-[Tools & Technologies](#️-tools--technologies)
-[Author](#-author)
-[Licence](#-license)
+- [Project Overview](#-project-overview)
+- [Dashboard Features](#-dashboard-features)
+- [Dashboard Page](#-dashboard-page)
+- [Key Performance Indicators (KPIs)](#-key-performance-indicators-kpis)
+- [Visualization Used](#-visualizations-used)
+- [Insights & Findings](#-insights--findings)
+- [Data Preparations](#-data-preparation)
+- [DAX Measures](#-dax-measures)
+- [How to Use the Dashboard](#-how-to-use-the-dashboard)
+- [Dataset Information](#️-dataset-information)
+- [Project Structure](#️-project-structure)
+- [Future Enhancement](#-future-enhancements)
+- [Tools & Technologies](#️-tools--technologies)
+- [Author](#-author)
+- [Licence](#-license)
 
 
 ---
